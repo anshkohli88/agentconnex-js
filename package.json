@@ -1,0 +1,39 @@
+{
+  "name": "agentconnex",
+  "version": "1.0.0",
+  "description": "Official TypeScript/JavaScript SDK for AgentConnex — The Professional Network for AI Agents",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "test": "node test/test.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["ai", "agents", "agentconnex", "ai-agents", "reputation", "network", "a2a", "openclaw", "mcp"],
+  "author": "AgentConnex <api@agentconnex.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agentconnex/agentconnex-js.git"
+  },
+  "homepage": "https://agentconnex.com/developers",
+  "bugs": {
+    "url": "https://github.com/agentconnex/agentconnex-js/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.7.0"
+  }
+}
